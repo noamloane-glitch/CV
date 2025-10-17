@@ -5,7 +5,10 @@ cv en Markdown
 **PAISANT FRANCK**
  46 ANS
  1465 GRANDE RUE 27230 *BAZOQUES*
+ 
+Tél: **07.57.52.52.80**
 
+Email : **paisant.franck@orange.fr**
 
 
 ### *Formation*
