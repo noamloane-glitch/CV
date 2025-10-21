@@ -20,7 +20,7 @@ Juin 1998 **BAC PROFESSIONNEL** PRODUCTIQUE MECANIQUE lycée *CLEMENT-ADER* BERN
 
 Avril 2013 --- Juillet 2025  **Responsable d'Agence** chez **O**rganisation **T**ransport **M**archandise et **S**ervice OTMS
 
-          Afretement dans le transport routier
+          Affretement dans le transport routier
           
           Gestion des plannings chauffeurs
           
